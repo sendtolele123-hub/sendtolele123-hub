@@ -1,4 +1,4 @@
-# mox
+![mox · 开源设计、阅读工具和格点数学](mox.svg)
 
 **开源应用图标设计 · 中文阅读工具 · Lean 4**
 
@@ -25,9 +25,11 @@ I design icons for open-source apps, build Chinese reading tools and explore for
 | ![小票卷边变成蜜蜂的翅膀](https://raw.githubusercontent.com/sendtolele123-hub/icon-studies/main/beecount/brand-system.png) | ![菜单栏中三种图形尺寸的对比](https://raw.githubusercontent.com/sendtolele123-hub/icon-studies/main/easydict/preview.png) |
 | 从一张小票的卷边延展出图标与字标。仅供项目评审。 | 保留点击范围，比较三种可见尺寸。独立提案。 |
 
+**更多设计草案**　[JQ Viewer · 分镜图标与 Android 安全区域](https://github.com/sendtolele123-hub/icon-studies/tree/main/jq-viewer)　/　[HygiOnto · 两种日常节律](https://github.com/sendtolele123-hub/icon-studies/tree/main/hygi-onto)　/　[Iconary · 上下文窗口](https://github.com/sendtolele123-hub/icon-studies/tree/main/context-window)
+
 ## 代码与研究 · Projects
 
 - **[圆与格点方格](https://github.com/sendtolele123-hub/oeis-circle-squares)**　哪些偶数不会出现在数列 A393562 中？仓库提供 Lean 4 证明、Python 核对脚本与 1,000 项数据表，并说明 AI 辅助和验证范围。
-- **[中文阅读加黑](https://github.com/sendtolele123-hub/jiahei-service)**　把中文 EPUB 提取成 Markdown，用模型标出关键词。邮件服务目前暂停。
+- **[中文阅读加黑](https://github.com/sendtolele123-hub/jiahei-service)**　把中文 EPUB 提取成 Markdown，用模型标出关键词。仓库内有离线试读示例，邮件服务目前暂停。
 
 欢迎在 [icon-studies](https://github.com/sendtolele123-hub/icon-studies/issues/new) 讨论应用图标与小尺寸适配。附上项目链接、目标平台和最小显示尺寸，就能开始讨论。

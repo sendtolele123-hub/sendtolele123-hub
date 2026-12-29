@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="204" viewBox="0 0 1160 204">
+<title>mox / Icons, reading and math</title>
+<desc>A handwritten geometric mox wordmark with a folded page, a highlighted paragraph and a quarter circle crossing a lattice.</desc>
+<rect width="1160" height="204" rx="22" fill="#103b39"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="22" stroke="#f3f7e9" fill="none">
+<path d="M55 137V69M55 94a26 26 0 0 1 52 0v43M107 94a26 26 0 0 1 52 0v43"/>
+<circle cx="223" cy="103" r="35"/>
+<path d="M291 69l63 68m0-68-63 68"/>
+</g>
+<circle cx="394" cy="134" r="13" fill="#ff995f"/>
+<g transform="translate(632 44) rotate(-12 50 59)">
+<path d="M18 0h46l35 35v65q0 16-16 16H18Q2 116 2 100V16Q2 0 18 0" fill="#76e2b9"/>
+<path d="M64 0v22q0 13 13 13h22" fill="#fff6e6"/>
+<path d="M31 59h40M31 79h25" stroke="#103b39" stroke-linecap="round" stroke-width="9"/>
+</g>
+<g stroke-width="13" stroke-linecap="round" fill="none">
+<path d="M819 65h81m-81 25h14m52 0h20m-86 25h81m-81 25h50" stroke="#f7f6e9"/>
+<path d="M851 90h16" stroke="#ff995f"/>
+</g>
+<g transform="translate(988 44)">
+<path d="M0 0h116v116H0ZM0 29h116M0 58h116M0 87h116M29 0v116M58 0v116M87 0v116" stroke="#49837b" stroke-width="2" fill="none"/>
+<path d="M0 34a82 82 0 0 1 82 82" stroke="#76e2b9" stroke-width="8" fill="none"/>
+<circle cx="58" cy="58" r="9" fill="#ff995f"/>
+</g>
+</svg>
